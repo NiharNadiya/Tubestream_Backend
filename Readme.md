@@ -211,6 +211,7 @@ This project was built to gain practical experience with:
 
 **Nihar Nadiya**
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/NiharNadiya
 
-LinkedIn: https://linkedin.com/in/yourprofile
+
+
